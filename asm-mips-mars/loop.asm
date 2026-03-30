@@ -31,3 +31,6 @@ loop:
 	add $t0, $t0, 1
 	b loop
 saiu_do_loop:
+	# program end
+	li $v0, 10
+	syscall

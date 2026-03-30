@@ -24,4 +24,6 @@ maior:
 	syscall
 
 saida:
-
+	# program end
+	li $v0, 10
+	syscall

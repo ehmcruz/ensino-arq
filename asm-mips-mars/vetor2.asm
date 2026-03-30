@@ -72,3 +72,7 @@ newline:    .asciiz    "\n"
 	add $v0, $zero, 4
 	la $a0, newline
 	syscall
+
+	# program end
+	li $v0, 10
+	syscall
